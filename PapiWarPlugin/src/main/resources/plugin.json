@@ -1,0 +1,5 @@
+{
+  "main" : "com.eu.habbo.plugin.papi.WarPlugin",
+  "name" : "WarPlugin",
+  "author" : "Papi"
+}
